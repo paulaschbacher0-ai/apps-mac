@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Dynamic Island</string>
+<key>CFBundleDisplayName</key><string>Dynamic Island</string>
+<key>CFBundleIdentifier</key><string>local.dynamicisland.mac</string>
+<key>CFBundleExecutable</key><string>DynamicIsland</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleDevelopmentRegion</key><string>fr</string>
+<key>LSMinimumSystemVersion</key><string>15.0</string>
+<key>LSUIElement</key><true/>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSAudioCaptureUsageDescription</key><string>Nécessaire pour régler le volume de chaque app séparément. Le son est traité en direct, jamais enregistré.</string>
+<key>NSMicrophoneUsageDescription</key><string>Pour écouter la question que tu poses à Claude. Le micro ne s’ouvre que lorsque tu lances l’écoute.</string>
+<key>NSSpeechRecognitionUsageDescription</key><string>Pour transformer ta question en texte avant de l’envoyer à Claude.</string>
+<key>NSBluetoothAlwaysUsageDescription</key><string>Nécessaire pour afficher la batterie de ton iPhone.</string>
+</dict></plist>
